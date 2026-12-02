@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="以地方赛事与青年文化为出发点，建立可延展的角色 IP 视觉。项目以 AI 辅助设计，兼顾地域识别与年轻、亲和的传播气质。">
+  <meta name="theme-color" content="#efefef">
+  <title>展展村 BA / 郑海泉作品集</title>
+  <link rel="icon" href="../assets/source/hq-badge.png" type="image/png">
+  <link rel="stylesheet" href="../assets/project-page.css">
+</head>
+<body>
+  <div class="read-progress" aria-hidden="true"></div>
+  <header class="project-nav">
+    <a class="back-link" href="../index.html">返回作品目录</a>
+    <a class="nav-mark" href="../index.html" aria-label="郑海泉作品集首页">
+      <img src="../assets/source/hiq-logo.png" alt="">
+    </a>
+    <span class="project-category">CULTURAL IP</span>
+  </header>
+
+  <h1 class="sr-only">展展村 BA</h1>
+
+  
+    <main class="project-board" id="project-board" aria-label="展展村 BA完整项目 PDF">
+      
+        <img
+          class="board-tile"
+          src="../assets/project-media/pages/village-ba/tile-001.webp"
+          alt="展展村 BA项目长图第 1 部分"
+          width="1600"
+          height="2133"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+        >
+        <img
+          class="board-tile"
+          src="../assets/project-media/pages/village-ba/tile-002.webp"
+          alt="展展村 BA项目长图第 2 部分"
+          width="1600"
+          height="2133"
+          loading="lazy"
+          decoding="async"
+          
+        >
+        <img
+          class="board-tile"
+          src="../assets/project-media/pages/village-ba/tile-003.webp"
+          alt="展展村 BA项目长图第 3 部分"
+          width="1600"
+          height="2133"
+          loading="lazy"
+          decoding="async"
+          
+        >
+        <img
+          class="board-tile"
+          src="../assets/project-media/pages/village-ba/tile-004.webp"
+          alt="展展村 BA项目长图第 4 部分"
+          width="1600"
+          height="auto"
+          loading="lazy"
+          decoding="async"
+          
+        >
+    </main>
+  
+
+  <footer class="project-end">
+    <p>© 2026 郑海泉 · 展展村 BA</p>
+    <a class="next-project" href="landscape.html">下一项目 / 锦观叠境</a>
+  </footer>
+  <script>
+    const progress = document.querySelector(".read-progress");
+    const updateProgress = () => {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progress.style.width = max > 0 ? Math.min(100, scrollY / max * 100) + "%" : "0";
+    };
+    addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
+  </script>
+</body>
+</html>
