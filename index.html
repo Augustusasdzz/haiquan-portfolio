@@ -1544,9 +1544,9 @@
 
     .project-field {
       position: absolute;
-      top: clamp(11rem, 22vh, 14rem);
+      top: clamp(10.75rem, 19vh, 12.5rem);
       right: var(--pad);
-      bottom: clamp(4rem, 8vh, 6rem);
+      bottom: 4.25rem;
       left: var(--pad);
       z-index: 2;
       width: auto;
@@ -1765,7 +1765,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      width: calc(min(14.2vw, 16.8vh, 13rem) * var(--fit-scale, 1));
+      width: calc(min(15.6vw, 18.5vh, 14.6rem) * var(--fit-scale, 1));
       padding: 0;
       border: 0;
       background: transparent;
@@ -1808,33 +1808,44 @@
       height: auto;
       object-fit: contain;
       filter: drop-shadow(0 12px 10px rgba(0, 0, 0, 0.18));
-      transition: transform 650ms var(--ease);
+      scale: var(--icon-scale, 1.12);
+      transition: scale 650ms var(--ease);
     }
 
     .project-card:hover .project-image {
-      transform: scale(1.035) rotate(1deg);
+      scale: calc(var(--icon-scale, 1.12) * 1.035);
     }
 
     .project-tag {
       position: relative;
       z-index: 2;
       display: block;
-      width: max-content;
+      width: 100%;
       max-width: 100%;
-      margin: 0.38rem 0 0;
-      padding: 0.24rem 0.42rem;
-      background: var(--tag-color, var(--cobalt));
-      color: var(--tag-text, white);
-      font-size: clamp(0.56rem, 0.64vw, 0.66rem);
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      text-align: center;
-      text-wrap: balance;
+      margin: 0.46rem 0 0;
+      padding: 0.42rem 0.52rem;
+      background: #050505;
+      color: white;
+      font-size: clamp(0.62rem, 0.74vw, 0.76rem);
+      line-height: 1.16;
+      letter-spacing: -0.015em;
+      text-align: left;
+      text-wrap: pretty;
       vertical-align: top;
     }
 
     .project-tag span {
       display: block;
+    }
+
+    .project-3,
+    .project-8,
+    .project-11 {
+      --icon-scale: 1.16;
+    }
+
+    .project-10 {
+      --icon-scale: 1.2;
     }
 
     .project-1 {
@@ -2438,9 +2449,9 @@
       .project-tag {
         position: relative;
         z-index: 2;
-        margin: 0.34rem 0 0;
-        padding: 0.22rem 0.34rem;
-        font-size: 0.55rem;
+        margin: 0.38rem 0 0;
+        padding: 0.36rem 0.42rem;
+        font-size: 0.6rem;
       }
 
       .project-tag span {
@@ -2651,8 +2662,8 @@
         position: relative;
         z-index: 2;
         margin: 0.3rem 0 0;
-        padding: 0.2rem 0.3rem;
-        font-size: 0.52rem;
+        padding: 0.34rem 0.38rem;
+        font-size: 0.54rem;
       }
 
       .project-tag span {
@@ -2880,8 +2891,8 @@
 
       .project-tag {
         margin-top: 0.18rem;
-        padding: 0.08rem 0.16rem;
-        font-size: 0.43rem;
+        padding: 0.2rem 0.24rem;
+        font-size: 0.46rem;
       }
 
       .table-footer {
@@ -3101,8 +3112,8 @@
             <button class="collage-item collage-film" type="button" data-project="film" aria-label="查看 AI 创意短片合集">
               <img src="assets/project-icons/film.webp" alt="AI 创意短片中的电影感人物画面">
             </button>
-            <button class="collage-item collage-echain" type="button" data-project="echain" aria-label="查看婴儿食材安全判断七步法手册项目">
-              <img src="assets/project-icons/echain.webp" alt="eChain 婴儿食材安全判断七步法手册">
+            <button class="collage-item collage-echain" type="button" data-project="echain" aria-label="查看 eChain 基于情绪共鸣的音乐产品 C 端用户体验设计项目">
+              <img src="assets/project-icons/echain.webp" alt="eChain 音乐产品用户体验设计">
             </button>
           </div>
           <button class="folder-front" type="button" aria-controls="folder-project-items" aria-expanded="false" aria-label="打开作品文件夹">
@@ -3285,81 +3296,81 @@
       <p class="table-intro">Selected works 2024–2026.<br>从视觉交互、品牌到文化创意，这些项目记录了我如何把复杂的问题变成可以被看见、被体验、被记住的东西。</p>
 
       <div class="project-field">
-        <button class="project-card project-1" type="button" data-project="village-ba" aria-label="查看展展村 BA IP 文创项目">
+        <button class="project-card project-1" type="button" data-project="village-ba" aria-label="查看展展安康岚皋县村 BA IP 文创设计项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/langao.webp" alt="村 BA IP 文创角色形象">
           </span>
-          <span class="project-tag">展展村 BA</span>
+          <span class="project-tag">展展——安康岚皋县「村BA」IP文创设计（AI辅助）</span>
         </button>
 
-        <button class="project-card project-2" type="button" data-project="landscape" aria-label="查看锦观叠境数字山水项目">
+        <button class="project-card project-2" type="button" data-project="landscape" aria-label="查看锦观叠境 AI 壮锦纹样数字桂林山水互动影像项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/jingguan.webp" alt="锦观叠境数字山水互动影像视觉">
           </span>
-          <span class="project-tag">锦观叠境</span>
+          <span class="project-tag">锦观叠境——AI壮锦纹样数字桂林山水互动影像</span>
         </button>
 
-        <button class="project-card project-3" type="button" data-project="pawgo" aria-label="查看 Pawgo 城市遛狗社交平台项目">
+        <button class="project-card project-3" type="button" data-project="pawgo" aria-label="查看 Pawgo 城市遛狗社交与健康生活品牌项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/pawgo.webp" alt="Pawgo 城市遛狗社交平台品牌标志">
           </span>
-          <span class="project-tag">Pawgo 城市遛狗社交</span>
+          <span class="project-tag">Pawgo——城市遛狗社交与健康生活品牌</span>
         </button>
 
-        <button class="project-card project-4" type="button" data-project="newyear" aria-label="查看岁华锦礼新春文创项目">
+        <button class="project-card project-4" type="button" data-project="newyear" aria-label="查看岁华锦礼 AIGC 辅助盘锦印象新春文创设计项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/suihua.webp" alt="岁华锦礼盘锦印象新春文创红包设计">
           </span>
-          <span class="project-tag">岁华锦礼</span>
+          <span class="project-tag">岁华锦礼——AIGC辅助「盘锦印象」新春文创设计</span>
         </button>
 
-        <button class="project-card project-5" type="button" data-project="tianma" aria-label="查看天马载福新春美陈项目">
+        <button class="project-card project-5" type="button" data-project="tianma" aria-label="查看天马载福 2026 新春美陈设计项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/tianma.webp" alt="天马载福 2026 新春美陈设计">
           </span>
-          <span class="project-tag">天马载福｜2026 新春美陈</span>
+          <span class="project-tag">天马载福——2026新春美陈设计</span>
         </button>
 
-        <button class="project-card project-6" type="button" data-project="pawgo-campaign" aria-label="查看 Pawgo 万圣节运营项目">
+        <button class="project-card project-6" type="button" data-project="pawgo-campaign" aria-label="查看 Pawgo 城市遛狗社交万圣节运营设计方案项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/pawgo-halloween.webp" alt="Pawgo 万圣节城市遛狗社交运营方案主视觉">
           </span>
-          <span class="project-tag">Pawgo 万圣节运营</span>
+          <span class="project-tag">Pawgo——城市遛狗社交万圣节运营设计方案</span>
         </button>
 
-        <button class="project-card project-7" type="button" data-project="internet" aria-label="查看世界互联网大会数字丝路发展论坛项目">
+        <button class="project-card project-7" type="button" data-project="internet" aria-label="查看世界互联网大会数字丝路发展论坛视觉系统项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/hulianwang.webp" alt="世界互联网大会数字丝路发展论坛视觉">
           </span>
-          <span class="project-tag">数字丝路发展论坛</span>
+          <span class="project-tag">世界互联网大会——数字丝路发展论坛视觉系统</span>
         </button>
 
-        <button class="project-card project-8" type="button" data-project="aviation" aria-label="查看航空科技文化节项目">
+        <button class="project-card project-8" type="button" data-project="aviation" aria-label="查看西北工业大学第四届航空科技文化节项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/xibeigongye.webp" alt="西北工业大学航空科技文化节视觉">
           </span>
-          <span class="project-tag">航空科技文化节</span>
+          <span class="project-tag">西北工业大学第四届航空科技文化节——御风而行·为国添翼</span>
         </button>
 
-        <button class="project-card project-9" type="button" data-project="yulin" aria-label="查看榆林学院 100 周年校庆项目">
+        <button class="project-card project-9" type="button" data-project="yulin" aria-label="查看榆林学院一百周年校庆校园文化创意策划项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/yulin.webp" alt="榆林学院 100 周年校庆文创设计">
           </span>
-          <span class="project-tag">榆林学院 100 周年</span>
+          <span class="project-tag">榆林学院（绥德师范）100周年校庆校园文化创意策划</span>
         </button>
 
-        <button class="project-card project-10" type="button" data-project="echain" aria-label="查看婴儿食材安全判断七步法手册项目">
+        <button class="project-card project-10" type="button" data-project="echain" aria-label="查看 eChain 基于情绪共鸣的音乐产品 C 端用户体验设计项目">
           <span class="project-image-box">
-            <img class="project-image" src="assets/project-icons/echain.webp" alt="eChain 婴儿食材安全判断七步法手册">
+            <img class="project-image" src="assets/project-icons/echain.webp" alt="eChain 音乐产品用户体验设计">
           </span>
-          <span class="project-tag">eChain 婴儿食材安全判断七步法手册</span>
+          <span class="project-tag">eChain——基于情绪共鸣的音乐产品C端用户体验设计</span>
         </button>
 
-        <button class="project-card project-11" type="button" data-project="film" aria-label="查看 AI 创意短片合集">
+        <button class="project-card project-11" type="button" data-project="film" aria-label="查看 AI 创意短片合集电影感生成影像实践项目">
           <span class="project-image-box">
             <img class="project-image" src="assets/project-icons/film.webp" alt="AI 创意短片中的电影感人物画面">
           </span>
-          <span class="project-tag">AI 创意短片合集</span>
+          <span class="project-tag">AI创意短片合集——电影感生成影像实践</span>
         </button>
       </div>
 
@@ -3404,7 +3415,7 @@
     const projects = {
       "village-ba": {
         number: "01 / CULTURAL IP",
-        title: "展展：安康岚皋县「村 BA」",
+        title: "展展——安康岚皋县「村 BA」IP 文创设计",
         image: "assets/project-icons/langao.webp",
         alt: "展展村 BA IP 文创角色形象",
         description: "以地方赛事与青年文化为出发点，建立可延展的角色 IP 视觉。项目以 AI 辅助设计，兼顾地域识别与年轻、亲和的传播气质。",
@@ -3417,7 +3428,7 @@
       },
       "landscape": {
         number: "02 / DIGITAL IMAGE",
-        title: "锦观叠境",
+        title: "锦观叠境——AI 壮锦纹样数字桂林山水互动影像",
         image: "assets/project-icons/jingguan.webp",
         alt: "锦观叠境数字山水互动影像画面",
         description: "将壮锦纹样与桂林山水转译为数字互动影像装置。项目以文化纹样、空间层次和生成视觉为线索，探索传统图形在动态媒介里的新叙事。",
@@ -3429,7 +3440,7 @@
       },
       "pawgo": {
         number: "03 / UI · UX",
-        title: "Pawgo 城市遛狗社交",
+        title: "Pawgo——城市遛狗社交与健康生活品牌",
         image: "assets/project-icons/pawgo.webp",
         alt: "Pawgo 城市遛狗社交平台品牌标志",
         description: "Pawgo 面向城市养宠人群，围绕遛狗、社交与线下探索建立 C 端产品体验。通过轻量、友好的品牌符号连接线上产品与真实城市空间。",
@@ -3441,7 +3452,7 @@
       },
       "newyear": {
         number: "04 / NEW YEAR IP",
-        title: "岁华锦礼",
+        title: "岁华锦礼——AIGC 辅助「盘锦印象」新春文创设计",
         image: "assets/project-icons/suihua.webp",
         alt: "岁华锦礼盘锦印象新春文创红包",
         description: "以「盘锦印象」为文化母题的新春文创设计。项目采用 AI 辅助生成与后期平面设计结合的方式，在节日礼赠场景中建立地方文化识别。",
@@ -3454,7 +3465,7 @@
       },
       "tianma": {
         number: "05 / SPRING FESTIVAL DISPLAY",
-        title: "天马载福",
+        title: "天马载福——2026 新春美陈设计",
         image: "assets/project-icons/tianma.webp",
         alt: "天马载福 2026 新春美陈设计",
         description: "以“天马载福”为主题展开的 2026 新春美陈设计，围绕节日空间、现场氛围和视觉传播建立统一的新春场景。",
@@ -3466,7 +3477,7 @@
       },
       "film": {
         number: "11 / MOVING IMAGE",
-        title: "AI 创意短片合集",
+        title: "AI 创意短片合集——电影感生成影像实践",
         image: "assets/project-icons/film.webp",
         alt: "AI 创意短片中的电影感人物画面",
         description: "以 AI 影像参与创意短片与视觉实验，结合分镜、场景和镜头设计，探索生成内容在电影感叙事与商业视觉里的实际边界。",
@@ -3478,20 +3489,20 @@
         ]
       },
       "echain": {
-        number: "10 / INFORMATION DESIGN",
-        title: "eChain",
+        number: "10 / UI · UX",
+        title: "eChain——基于情绪共鸣的音乐产品 C 端用户体验设计",
         image: "assets/project-icons/echain.webp",
-        alt: "eChain 婴儿食材安全判断七步法手册",
-        description: "以婴儿食材安全判断为主题的信息设计项目，将复杂的判断流程整理为清晰、可读的七步法手册。",
+        alt: "eChain 基于情绪共鸣的音乐产品用户体验设计",
+        description: "eChain 围绕“让每一次聆听成为共鸣”展开音乐产品 C 端用户体验设计，连接个性化推荐、社交发现与沉浸式聆听场景。",
         fields: [
-          ["项目类型", "信息设计 / 科普手册"],
-          ["工作范围", "信息梳理 / 视觉设计"],
-          ["年份", "2024–2026"]
+          ["项目类型", "音乐产品 / C 端用户体验"],
+          ["工作范围", "产品策略 / UX / UI / 品牌视觉"],
+          ["年份", "2026"]
         ]
       },
       "pawgo-campaign": {
         number: "06 / CAMPAIGN",
-        title: "Pawgo 万圣节运营",
+        title: "Pawgo——城市遛狗社交万圣节运营设计方案",
         image: "assets/project-icons/pawgo-halloween.webp",
         alt: "Pawgo 城市遛狗社交万圣节运营方案主视觉",
         description: "Pawgo 的节日运营视觉延展，以万圣节为内容场景，将宠物社交、城市路线和年轻文化组合成一套活泼的品牌活动语言。",
@@ -3503,7 +3514,7 @@
       },
       "internet": {
         number: "07 / EVENT DESIGN",
-        title: "数字丝路发展论坛",
+        title: "世界互联网大会——数字丝路发展论坛视觉系统",
         image: "assets/project-icons/hulianwang.webp",
         alt: "世界互联网大会数字丝路发展论坛视觉",
         description: "2024 年世界互联网大会数字丝路发展论坛的平面设计与活动空间设计，以论坛主题为核心组织现场视觉和空间信息。",
@@ -3515,7 +3526,7 @@
       },
       "aviation": {
         number: "08 / CAMPUS EVENT",
-        title: "航空科技文化节",
+        title: "西北工业大学第四届航空科技文化节——御风而行·为国添翼",
         image: "assets/project-icons/xibeigongye.webp",
         alt: "西北工业大学航空科技文化节视觉",
         description: "2024 年全国科技活动周西北工业大学第四届航空科技文化节的视觉与美陈设计，负责平面设计和现场美陈的整体执行。",
@@ -3527,7 +3538,7 @@
       },
       "yulin": {
         number: "09 / ANNIVERSARY",
-        title: "榆林学院 100 周年",
+        title: "榆林学院（绥德师范）100 周年校庆校园文化创意策划",
         image: "assets/project-icons/yulin.webp",
         alt: "榆林学院 100 周年校庆文创设计",
         description: "榆林学院 100 周年校庆物料平面设计与美陈设计，围绕校庆纪念、校园空间和传播场景建立统一视觉。",
@@ -4067,8 +4078,8 @@
       const landscapeMode = innerHeight <= 500 && innerWidth > innerHeight;
       const compactMode = !landscapeMode && matchMedia("(max-width: 430px)").matches;
       const rowMode = !landscapeMode && !compactMode && matchMedia("(max-width: 768px)").matches;
-      const clearance = landscapeMode ? 6 : compactMode || rowMode ? 10 : 18;
-      const separation = landscapeMode ? 2 : compactMode || rowMode ? 8 : 14;
+      const clearance = landscapeMode ? 4 : compactMode || rowMode ? 6 : 10;
+      const separation = landscapeMode ? 1 : compactMode || rowMode ? 4 : 6;
       const scales = [];
       for (let scale = 1.8; scale >= 0.3; scale -= 0.025) {
         scales.push(Math.round(scale * 1000) / 1000);
